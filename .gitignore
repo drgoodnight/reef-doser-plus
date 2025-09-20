@@ -1,8 +1,15 @@
+# Ignore secrets (Wi-Fi, TZ settings)
+secrets.py
+
+# Runtime config/state (auto-generated)
+doser_cfg.json
+
+# Python cache / compiled modules
 __pycache__/
 *.mpy
-secrets.py
-doser_cfg.json
-.DS_Store
-*.swp
+
+# VS Code project files (optional, safe to ignore)
 .vscode/
-.idea/
+
+firmware
+logs
